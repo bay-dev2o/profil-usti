@@ -1,0 +1,28 @@
+{
+  "name": "Universitas Sains dan Teknologi Indonesia",
+  "short_name": "USTI Pekanbaru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0072",
+  "theme_color": "#5d00d4",
+  "description": "Kampus Digital Masa Depan - Universitas Sains dan Teknologi Indonesia Pekanbaru",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-usti.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-usti.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-usti.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
